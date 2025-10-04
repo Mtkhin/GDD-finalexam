@@ -1,0 +1,36 @@
+﻿<Properties StartupConfiguration="{E3214806-4CA2-D4F5-D5CA-EA4B35F9E93C}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/PauseMenuUI.cs">
+    <Files>
+      <File FileName="Assets/Scripts/MainMenuUI.cs" Line="17" Column="6" />
+      <File FileName="Assets/Scripts/PauseMenuUI.cs" Line="19" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="GDD_final_6611281" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Scripts" expanded="True">
+                <Node name="PauseMenuUI.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+      <Pad Id="MonoDevelop.UnitTesting.TestPad">
+        <State name="__root__">
+          <Node name="Unity" expanded="True" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="b37a14aa-165e-4ace-a85f-2bcb50cba2d7" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
